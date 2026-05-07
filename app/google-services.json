@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "23956209657",
+    "firebase_url": "https://kaamwale-9e209-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "kaamwale-9e209",
+    "storage_bucket": "kaamwale-9e209.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:23956209657:android:6228ebc34aaa18b2310728",
+        "android_client_info": {
+          "package_name": "com.example.kaamwale"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzAZWY5dvvYJQ0sxiws2_5-5iDV_o1ddI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

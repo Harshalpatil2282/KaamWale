@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+
+
+    <application
+        android:enableOnBackInvokedCallback="true"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.KaamWale">
+
+        <!-- NEW: SplashScreenActivity is now the launcher activity -->
+        <activity
+            android:name=".SplashScreenActivity"
+            android:exported="true"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" > <!-- Optional: Use NoActionBar theme for splash -->
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- LoginActivity no longer the launcher -->
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="true">
+        </activity>
+
+        <activity android:name=".MainActivity" android:exported="true"/>
+        <activity android:name=".auth.SignupActivity" />
+        <activity android:name=".auth.RoleSelectActivity" />
+        <activity android:name=".dashboard.HomeActivity" />
+        <activity android:name=".services.ServiceListActivity" />
+        <activity android:name=".services.ProfileActivity" />
+        <activity android:name=".services.ProviderProfileActivity" />
+        <activity android:name=".services.BookingActivity" />
+        <activity android:name=".services.UserProfileActivity" />
+        <activity android:name=".services.BookingHistoryActivity" />
+        <activity android:name=".services.BookingRequestsActivity" />
+        <activity android:name=".services.NotificationListActivity" />
+        <activity android:name=".chat.ChatActivity" />
+        <activity android:name=".chat.ChatListActivity" />
+        <activity
+            android:name=".services.ChatbotActivity"
+            android:exported="false"
+            android:theme="@style/Theme.KaamWale" />
+    </application>
+
+</manifest>

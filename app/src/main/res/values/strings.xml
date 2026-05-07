@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">KaamWale</string>
+
+    <!-- Drawer Header Strings -->
+    <string name="nav_header_desc">Profile Picture</string>
+    <string name="nav_header_title">Your Name</string>
+    <string name="nav_header_subtitle">your.email@example.com</string>
+
+    <!-- Navigation Drawer Strings -->
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+    <!-- Sort Options for ServiceListActivity -->
+    <string-array name="sort_options">
+        <item>Recommended</item>
+        <item>Distance (Nearest)</item>
+        <item>Rating (Highest)</item>
+        <item>Price (Lowest)</item>
+    </string-array>
+</resources>
